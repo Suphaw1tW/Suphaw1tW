@@ -1,4 +1,4 @@
-# Hi, I'm Computer Science Student.
+# I'm Computer Science Student.
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=thammarat-ai&theme=react-dark&hide_border=true" alt="GitHub Streak Stats" />
