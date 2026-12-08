@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-> **I am a Computer Science student with a passion for technology, programming, and problem-solving. I enjoy learning new technologies, developing my programming skills, and exploring innovative ideas through software development.
+> **I am a Computer Science student with a passion for technology, programming, and problem-solving. I enjoy learning new technologies, developing my programming skills
 ## 🛠 Tech Stack & Tools
 
 [![My Skills](https://skillicons.dev/icons?i=html,css,js,react,ts,next,expressjs,nodejs,mongodb)](#)
